@@ -1,0 +1,54 @@
+# Binaries
+campus-sync-*
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+*.test
+*.out
+go.work
+
+# PocketBase data
+pb_data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+backup/
+*.backup
+*.bak
+
+# Temporary files
+tmp/
+temp/
+
+# Frontend (if included)
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
